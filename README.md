@@ -120,6 +120,16 @@ Open the local URL if it does not launch automatically:
 http://localhost:8501
 ```
 
+## Deploy on Render
+
+The repo includes a `render.yaml` Blueprint that runs the Streamlit app as a free web service (`colombia-comparte-sim`, health check at `/_stcore/health`). It needs no environment variables or secrets.
+
+1. In Render, choose **New > Blueprint** and pick this repository (and the branch that contains `render.yaml`).
+2. Confirm the service; there are no variables to fill in.
+3. Open the `.onrender.com` URL Render assigns once the deploy finishes.
+
+> Free web services sleep after 15 minutes without traffic; the first request after that can take about a minute.
+
 ## How to Use
 
 1. Select the number of users in the sidebar.
